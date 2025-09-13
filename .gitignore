@@ -1,0 +1,36 @@
+# C++ build directories
+/cpp/build/
+cmake-build/debig/
+/*.cmake
+
+# Python virtual environments
+/.venv/
+/env/
+/venv/
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Python packaging
+*.egg-info/
+*.egg
+dist/
+
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# PyCharm CLion Snap stuff
+/.idea/
+/cmake-build-*/
+
+# Backup files
+*~
+*.swp
